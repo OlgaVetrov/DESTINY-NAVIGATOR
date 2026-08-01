@@ -45,14 +45,14 @@ Users can navigate through different sections of the website and contact the spe
 
 🛠️ Technologies
 This project was built with:
-Technology	Purpose
-⚛️ React	Creating reusable components and managing application state
-🟨 JavaScript	Adding functionality and handling application logic
-🌐 React Router Creating navigation between pages
-🎨 CSS3	Styling, animations, and responsive design
-⚡ Vite	Development environment and project setup
-🔤 Google Fonts Creating elegant typography
-🎬 CSS Animations Adding smooth visual effects
+
+- ⚛️ React: 	Creating reusable components and managing application state;
+- 🟨 JavaScript: 	Adding functionality and handling application logic;
+- 🌐 React Router:  Creating navigation between pages;
+- 🎨 CSS3: 	Styling, animations, and responsive design;
+- ⚡ Vite: 	Development environment and project setup;
+- 🔤 Google Fonts:  Creating elegant typography;
+- 🎬 CSS Animations:  Adding smooth visual effects;
 
 ⭐ Main Feature
 The main idea of this project was to create a professional website for a real client, combining modern frontend technologies with an elegant and intuitive interface.
