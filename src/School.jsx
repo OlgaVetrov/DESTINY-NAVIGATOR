@@ -1,0 +1,59 @@
+import "./App.css";
+import { useState } from "react";
+
+function School() {
+  const [loading, setLoading] = useState(false);
+
+  const handleBooking = (service) => {
+    setLoading(true);
+
+    setTimeout(() => {
+      const telegram = "IngaNW";
+
+      window.open(
+        `https://t.me/${telegram}?text=Здравствуйте!%0AХочу записаться на услугу: ${service}`,
+        "_blank",
+      );
+
+      setLoading(false);
+    }, 2000);
+  };
+
+  return (
+    <div className="cont">
+      {loading && (
+        <div className="booking-loader">
+          <div className="loader-circle"></div>
+          <h2>✨Вы на пути к своему Посвящению✨ </h2>
+        </div>
+      )}
+
+      <h1>Обучение работе со Стихиями </h1>
+
+      <div className="services">
+        <div className="service-card">
+
+          <h3>Курс «Методы очищения 4 Стихиями» + посвящение в Кругу
+            Стихий </h3>
+          <p>
+            Я передаю знания о взаимодействии с Воздухом, Огнём, Водой и Землёй.
+          </p>
+
+          <p>
+            Вы научитесь очищать себя, близких и своё пространство — без
+            сторонней помощи (своей силой).
+          </p>
+
+          <h3>
+            Стоимость: (5 недель) 400 €
+          </h3>
+
+          <button onClick={() => handleBooking("Обучение работе со Стихиями")}>
+            Записаться
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+export default School;
