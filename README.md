@@ -1,4 +1,5 @@
 ✨  DESTINY-NAVIGATOR
+
 📌 Project Description
 DESTINY-NAVIGATOR Website is a responsive React application created for a wellness practitioner who provides energy healing sessions, Destiny Matrix consultations, and educational programs based on elemental practices.
 
