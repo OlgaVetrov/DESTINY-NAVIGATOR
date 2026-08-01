@@ -7,26 +7,25 @@ function About() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-  setVisible(true);
+    setVisible(true);
   }, [slide]);
- 
+
   const changeSlide = (number) => {
     setVisible(false);
 
-  setTimeout(() => {
-   setSlide(number);
-  }, 300);
-};
-
- const handleBooking = (service) => {
-      const telegram = "IngaNW";
-
-      window.open(
-        `https://t.me/${telegram}?text=Здравствуйте!%0AХочу записаться на услугу: ${service}`,
-        "_blank",
-      );
+    setTimeout(() => {
+      setSlide(number);
+    }, 300);
   };
 
+  const handleBooking = (service) => {
+    const telegram = "IngaNW";
+
+    window.open(
+      `https://t.me/${telegram}?text=Здравствуйте!%0AХочу записаться на услугу: ${service}`,
+      "_blank",
+    );
+  };
 
   return (
     <div className={visible ? "cont about-page show" : "cont about-page"}>
@@ -97,9 +96,9 @@ function About() {
                 десятилетиями практики.
               </p>
 
-             <button onClick={() => handleBooking("Косультация с Ингой")}>
-              Написать мне в Telegram
-            </button>
+              <button onClick={() => handleBooking("Косультация с Ингой")}>
+                Написать мне в Telegram
+              </button>
 
               <button className="more-button" onClick={() => changeSlide(1)}>
                 Вернуться назад

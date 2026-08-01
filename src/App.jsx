@@ -1,5 +1,4 @@
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
-
 import "./App.css";
 import Home from "./Home";
 import School from "./School";
@@ -9,32 +8,25 @@ import backgroundVideo from "./assets/background.mp4";
 function App() {
   return (
     <Router>
+      <div className="hero">
+        <video className="hero-video" autoPlay loop muted playsInline>
+          <source src={backgroundVideo} type="video/mp4" />
+        </video>
 
-    <div className="hero">
+        <nav>
+          <Link to="/" className="link">
+            Услуги
+          </Link>
 
-     <video className="hero-video"
-     autoPlay
-     loop
-     muted
-     playsInline
-     >
-      <source src={backgroundVideo} type="video/mp4" />
-    </video>
+          <Link to="/school" className="link">
+            Обучение
+          </Link>
 
-      <nav>
-        <Link to="/" className="link">
-          Услуги
-        </Link>
-
-        <Link to="/school" className="link">
-          Обучение
-        </Link>
-
-        <Link to="/about" className="link">
-          Обо мне
-        </Link>
-      </nav>
-  </div>
+          <Link to="/about" className="link">
+            Обо мне
+          </Link>
+        </nav>
+      </div>
 
       <Routes>
         <Route path="/" element={<Home />} />

@@ -20,7 +20,7 @@ function Home() {
       description:
         "Я помогаю увидеть структуру вашей жизни: деньги, отношения, здоровье, призвание. Это не гадание — это карта вашей души, которая показывает: ваш истинный путь, ваши ресурсы, ваши вызовы и их глубокий смысл.",
       price: 100,
-      priceDescription: "Расчёт \"Матрицы Судьбы\" и рекомендации",
+      priceDescription: 'Расчёт "Матрицы Судьбы" и рекомендации',
     },
   ];
 
@@ -60,7 +60,9 @@ function Home() {
 
             <p>{service.description}</p>
 
-            <p className="price">{service.priceDescription}: {service.price} €</p>
+            <p className="price">
+              {service.priceDescription}: {service.price} €
+            </p>
 
             <button onClick={() => handleBooking(service.title)}>
               Записаться
