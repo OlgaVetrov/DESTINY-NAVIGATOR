@@ -44,6 +44,7 @@ Users can navigate through different sections of the website and contact the spe
 - ✨ Experience smooth animations and interactive elements
 
 🛠️ Technologies
+
 This project was built with:
 
 - ⚛️ React: 	Creating reusable components and managing application state;
