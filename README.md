@@ -30,6 +30,7 @@ npm run dev
 After running the command, the application will open in your browser.
 
 🚀 Usage
+
 ✨ DESTINY-NAVIGATOR Website  allows visitors to explore services, educational programs, and information about the practitioner.
 
 Users can navigate through different sections of the website and contact the specialist through Telegram.
