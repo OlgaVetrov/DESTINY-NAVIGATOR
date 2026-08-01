@@ -1,16 +1,76 @@
-# React + Vite
+✨  DESTINY-NAVIGATOR
+📌 Project Description
+DESTINY-NAVIGATOR Website is a responsive React application created for a wellness practitioner who provides energy healing sessions, Destiny Matrix consultations, and educational programs based on elemental practices.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The purpose of this project was to create a modern and visually appealing website that presents the practitioner’s services, introduces her background, and provides users with an easy way to explore programs and contact the specialist.
 
-Currently, two official plugins are available:
+The website combines elegant design with interactive frontend functionality, focusing on usability, responsive layout, animations, and a smooth user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+📚 Table of Contents
+- Installation
+- Usage
+- Technologies
+- Main Features
+- Customization
+- Live Demo
+- Credits
 
-## React Compiler
+⚙️ Installation
+To run this project locally, follow these steps:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+git clone https://github.com/OlgaVetrov/DESTINY-NAVIGATOR.git
 
-## Expanding the ESLint configuration
+cd DESTINY-NAVIGATOR
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+npm install
+
+npm run dev
+
+After running the command, the application will open in your browser.
+
+🚀 Usage
+✨ DESTINY-NAVIGATOR Website  allows visitors to explore services, educational programs, and information about the practitioner.
+
+Users can navigate through different sections of the website and contact the specialist through Telegram.
+
+✨ What you can do:
+- 🌙 Explore energy healing services
+- 🔮 Learn about Destiny Matrix consultations
+- 📚 Discover educational programs
+- 👩‍💻 Read information about the practitioner
+- 💬 Send a booking request through Telegram
+- 📱 Use the responsive mobile version
+- ✨ Experience smooth animations and interactive elements
+
+🛠️ Technologies
+This project was built with:
+Technology	Purpose
+⚛️ React	Creating reusable components and managing application state
+🟨 JavaScript	Adding functionality and handling application logic
+🌐 React Router Creating navigation between pages
+🎨 CSS3	Styling, animations, and responsive design
+⚡ Vite	Development environment and project setup
+🔤 Google Fonts Creating elegant typography
+🎬 CSS Animations Adding smooth visual effects
+
+⭐ Main Feature
+The main idea of this project was to create a professional website for a real client, combining modern frontend technologies with an elegant and intuitive interface.
+
+This project helped practice building a complete React application, working with components, routing, hooks, dynamic rendering, and creating a user-focused frontend experience.
+
+🎨 Customization
+You can customize: background video, colors, typography, service information, images, layout and animations by editing the component files and App.css file. 
+
+🌐 Live Demo
+You can view the project here:
+
+https://destiny-navigator.netlify.app/
+
+👩‍💻 Credits
+Created with 💙 by:
+
+Olga Vetrov
+
+GitHub:
+
+https://github.com/OlgaVetrov
