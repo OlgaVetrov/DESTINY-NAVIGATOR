@@ -5,11 +5,20 @@ function School() {
   const [loading, setLoading] = useState(false);
 
   const handleBooking = (service) => {
+    const telegram = "IngaNW";
+    const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+
+    if (isMobile) {
+      window.open(
+        `https://t.me/${telegram}?text=Здравствуйте!%0AХочу записаться на услугу: ${service}`,
+        "_blank",
+      );
+      return;
+    }
+
     setLoading(true);
 
     setTimeout(() => {
-      const telegram = "IngaNW";
-
       window.open(
         `https://t.me/${telegram}?text=Здравствуйте!%0AХочу записаться на услугу: ${service}`,
         "_blank",
