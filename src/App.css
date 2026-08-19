@@ -153,8 +153,6 @@ border-radius: 50%;
 object-fit: cover;
 }
 
-/* LOADER */
-
 .booking-loader {
 position: fixed;
 inset: 0;
