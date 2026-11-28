@@ -101,7 +101,7 @@ function About() {
               </button>
 
               <button className="more-button" onClick={() => changeSlide(1)}>
-                Вернуться назад
+                Вернуться 
               </button>
             </div>
           </div>
